@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Julián Cuero – Automatización de Datos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-links">
+    <a href="#servicios" data-i18n="nav-servicios">Servicios</a>
+    <a href="#habilidades" data-i18n="nav-habilidades">Habilidades</a>
+    <a href="#proyectos" data-i18n="nav-proyectos">Proyectos</a>
+    <a href="#contacto" data-i18n="nav-contacto">Contacto</a>
+  </div>
+  <div class="lang-wrapper">
+  <span class="lang-label" data-i18n="lang-button">Ver en inglés (EN)</span>
+  <label class="lang-toggle">
+    <input type="checkbox" id="langSwitch">
+    <span class="slider"></span>
+  </label>
+</div>
+</nav>
+
+<header>
+  <h1 data-i18n="intro-title">👋 Hola, soy Julián Cuero</h1>
+  <p data-i18n="intro-subtitle">Ayudo a empresas a <strong>automatizar sus reportes y procesos</strong> de datos usando R, Power BI, Python y más.</p>
+  <p data-i18n="intro-detail">🔧 Automatización de reportes • Dashboards interactivos • Apps internas • Integraciones con APIs</p>
+  <a class="button" href="#contacto" data-i18n="contact-btn">Contáctame</a>
+</header>
+
+<section id="servicios">
+  <h2 data-i18n="servicios-titulo">💼 Qué puedo hacer por tu empresa</h2>
+  <ul>
+    <li data-i18n="s1">✔️ Automatizar reportes en Excel, Power BI o Tableau</li>
+    <li data-i18n="s2">✔️ Dashboards conectados a tus datos en tiempo real</li>
+    <li data-i18n="s3">✔️ Apps internas (Shiny, Power Apps) para gestionar operaciones</li>
+    <li data-i18n="s4">✔️ Integración con APIs y automatización con R o Python</li>
+    <li data-i18n="s5">✔️ Limpieza y estructuración de datos sin esfuerzo manual</li>
+  </ul>
+</section>
+
+<section id="habilidades">
+    <h2 data-i18n="habilidades-titulo">🧠 Habilidades</h2>
+    <p data-i18n="habilidades-parrafo">Estas son las herramientas y tecnologías que utilizo para automatizar procesos, analizar datos y construir soluciones personalizadas:</p>
+  
+    <div class="skill">
+      <div class="skill-label">R</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 95%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label">Python</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 85%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label">Microsoft Excel</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 90%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label">SQL (MySQL, PostgreSQL)</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 90%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label">Power BI</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 75%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label">Shiny / Power Apps</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 75%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label">Machine Learning</div>
+      <div class="skill-bar"><div class="skill-bar-fill" style="--level: 75%;"></div></div>
+    </div>
+  </section>
+  
+<section id="proyectos">
+  <h2 data-i18n="projects-title">📁 Proyectos</h2>
+
+  <div class="project">
+    <h3 data-i18n="project1-title">📊 Dashboard de ventas automatizado</h3>
+    <p data-i18n="project1-p">Conecta datos de Excel y muestra KPIs clave en Power BI. Incluye alertas y segmentación por canal.</p>
+    <a class="button" data-i18n="project1-button" href="https://app.powerbi.com/view?r=eyJrIjoiMTE0Y2JkZGUtNTliMC00NGZkLTlkNzktOTU1ZmI2MDUzN2E3IiwidCI6ImU5OTQwNzJiLTUyM2UtNGJmZS04NmUyLTQ0MmM1ZTEwYjI0NCIsImMiOjR9&pageName=c9a001df8b700985ab22" target="_blank">Ver demo</a>
+  </div>
+
+  <div class="project">
+    <h3 data-i18n="project2-title">⚙️ Proyecto de Machine Learning</h3>
+    <p data-i18n="project2-p">Proyecto de ML aplicado a la predicción del precio de una vivienda usando múltiples modelos de regresión.</p>
+    <a class="button" data-i18n="project2-button" href="https://rpubs.com/JulianCuero/713675" target="_blank">Ver demo</a>
+  </div>
+
+  <div class="project">
+    <h3 data-i18n="project3-title">🧹 Script de limpieza automática (R + Shiny + Excel)</h3>
+    <p data-i18n="project3-p">Elimina duplicados, organiza columnas y deja datos listos para reportar en 1 clic.</p>
+    <a class="button" data-i18n="project3-button" href="https://cuerojulian.shinyapps.io/shiny_app_for_portfolio/" target="_blank">Ver script</a>
+  </div>
+
+</section>
+
+<section id="contacto">
+  <h2 data-i18n="contacto-titulo">📩 Contáctame</h2>
+  <p data-i18n="contacto-desc">¿Tienes un proceso que te gustaría automatizar? Escríbeme:</p>
+  <ul>
+    <li>📧 <strong>julian.cuero@hotmail.com</strong></li>
+    <li>📱 <a href="https://wa.me/+573229378584?text=%C2%A1Hola!%20Tengo%20un%20proyecto%20y%20quisiera%20obtener%20m%C3%A1s%20informaci%C3%B3n%20%2F%20Hi!%20I%20have%20a%20project%20and%20would%20like%20additional%20information" target="_blank">WhatsApp</a></li>
+    <li>💼 <a href="https://linkedin.com/in/julián-felipe-cuero-quiñones-172001165" target="_blank">LinkedIn</a></li>
+    <li data-i18n="contacto-ubicacion">📍 Disponible para proyectos remotos o en Colombia</li>
+  </ul>
+</section>
+
+<footer>
+  <p data-i18n="footer-p">© 2025 Julián Cuero. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+  async function setLanguage(lang) {
+    const res = await fetch(`${lang}.json`);
+    const translations = await res.json();
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      if (translations[key]) el.innerHTML = translations[key];
+    });
+  }
+
+  document.getElementById("langSwitch").addEventListener("change", function () {
+    setLanguage(this.checked ? "en" : "es");
+  });
+
+  setLanguage("es");
+</script>
+
+</body>
+</html>
